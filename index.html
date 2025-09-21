@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FARIS ALNAJAR</title>
+
+  <!-- مكتبة AOS للأنيميشن -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Ubuntu", sans-serif;
+      font-weight: 300;
+      background-image: linear-gradient(to right, rgb(32, 33, 69), black);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: rgb(239, 216, 9);
+      text-decoration: none;
+    }
+
+    .container {
+      background-image: linear-gradient(to right, #01022de5, #0000006c), url("images/A.webp");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      width: 100%;
+      height: 100vh;
+    }
+
+    .container:hover {
+      background-image: linear-gradient(to right, #01022de5, transparent), url("images/A.webp");
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .logo {
+      font-size: 40px;
+      text-transform: uppercase;
+    }
+
+    ul {
+      width: 60%;
+      list-style: none;
+      display: flex;
+      justify-content: space-evenly;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul a {
+      border-bottom: 2px solid transparent;
+    }
+
+    ul a:hover {
+      border-bottom-color: white;
+    }
+
+    .contant {
+    font-style: italic;
+      color: rgb(5, 206, 179);
+      width: 50%;
+      margin-top: 50px;
+      padding: 30px;
+    }
+
+    .contant h2 {
+      font-size: 100px;
+      text-transform: uppercase;
+    }
+
+    .contant p {
+      letter-spacing: 2px;
+      width: 350px;
+      padding: 6px 10px;
+    }
+
+    .contant button {
+      font-size: 30px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+
+    .contant button:hover {
+      background-color: transparent;
+      border-color: rgb(134, 33, 33);
+      color: rgb(212, 15, 15);
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 20px;
+      background-color: #111;
+      color: white;
+      border-bottom: 1px solid #333;
+    }
+
+    section h2 {
+      font-size: 50px;
+      color: yellowgreen;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      font-style: italic;
+      color: aqua;
+      font-size: 18px;
+      line-height: 1.8;
+      max-width: 800px;
+    }
+
+    /* زر الرجوع للأعلى */
+    #topBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: rgb(28, 89, 211);
+      color: black;
+      font-size: 24px;
+      padding: 10px 15px;
+      border-radius: 50%;
+      text-decoration: none;
+      display: none;
+      z-index: 1000;
+      transition: 0.3s;
+    }
+
+    #topBtn:hover {
+      background-color: white;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <a href="#" class="logo">FARIS</a>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#class">Class</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#photos">Photos</a></li>
+      </ul>
+    </header>
+    <div class="contant">
+      <h2>FARIS</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+      </p>
+      <button>click here</button>
+    </div>
+  </div>
+<br>
+<br>
+<br>
+  <!-- الأقسام -->
+  <section id="home" data-aos="fade-up">
+    <h2>Home Section</h2>
+    <p>Welcome to the Avatar homepage. This section introduces the site and its theme. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta iste iusto velit harum iure dolorem quibusdam autem quaerat voluptate expedita quasi voluptatum labore, pariatur quia omnis dolores, quod cum quisquam quis ducimus dolorum temporibus quo. Quam atque rem earum sint assumenda sapiente itaque possimus quas. Illum eligendi eum consequatur quis laboriosam fugit quia deserunt facere ab corporis vel reprehenderit corrupti doloremque iusto ipsa asperiores, minima cum beatae dolores voluptatibus minus nam accusamus voluptatem! Quam iste quae adipisci repellat repudiandae minima? Minima nobis quisquam error exercitationem ex ipsam beatae, quos explicabo quae, placeat molestias impedit omnis delectus saepe repudiandae assumenda nesciunt.</p>
+  </section>
+
+  <section id="class" data-aos="fade-right">
+    <h2>Class Section</h2>
+    <p>Information about Avatar classes and schedules. You can customize this with lessons. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur voluptates earum, officia repellendus alias in debitis praesentium quae modi natus ipsum, cupiditate unde laudantium velit corporis fugiat minus qui. Ipsa nihil illum, voluptatibus expedita autem, hic ducimus fugiat itaque corrupti nam obcaecati? Velit exercitationem animi repudiandae nihil odio voluptatibus maiores saepe qui aliquid adipisci, ab reprehenderit eveniet ratione omnis dolorem, in vitae dolores iste perspiciatis at. Mollitia, earum ut. Quaerat eaque amet excepturi, temporibus ratione enim? Neque, laboriosam. Deserunt, voluptatum. Consequatur nulla alias dolores numquam soluta commodi nemo! Molestias possimus dignissimos velit, ducimus voluptas maiores facere magni quo itaque sequi!</p>
+  </section>
+
+  <section id="video" data-aos="fade-left">
+    <h2>Video Section</h2>
+    <p>Watch trailers, interviews, and behind-the-scenes clips from Avatar movies.</p>
+    <video src="images/videos/لكل منكم هدف بالحياة ----_ اجمل حالات واتس اب تحفيز للدراسة ------------(480P).mp4" controls muted height="300"  poster="images/M.jpg"></video>
+  </section>
+
+  <section id="photos" data-aos="zoom-in">
+    <h2>Photos Section</h2>
+    <p>Gallery of Avatar images and wallpapers. Use CSS or JS to build a real photo grid.</p>
+    <img src="images/A.webp" width="30%">
+    <img src="images/Q.jpg" width="30%">
+    <img src="images/Y.jpg" width="30%">
+    <img src="images/Y.jpg" width="30%">
+    <img src="images/S.jpg" width="30%">
+    <img src="images/M.jpg" width="30%">
+  </section>
+
+  <!-- زر الرجوع للأعلى -->
+  <a href="#" id="topBtn" title="رجوع للأعلى">⬆️</a>
+
+  <!-- مكتبة AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+    const btn = document.getElementById("topBtn");
+    window.onscroll = function () {
+      if (window.scrollY > 1200) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+    btn.onclick = function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    };
+    
+  </script>
+</body>
+</html>
